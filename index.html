@@ -3,330 +3,515 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Techrome Internationals (Pvt) Ltd | Technology Solutions Sri Lanka</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Techrome Internationals (Pvt) Ltd provides professional technology solutions, software development, web development, IT consulting, and digital solutions in Sri Lanka.">
-    <meta name="keywords" content="Techrome Internationals, technology solutions, software development, web development, IT consulting, cloud solutions, Sri Lanka">
-    <meta name="theme-color" content="#07111f">
+    <title>Techrome Internationals | Software, Web, Mobile &amp; IT Services in Ja-Ela, Sri Lanka</title>
+    <meta name="description" content="Techrome Internationals (Pvt) Ltd is a technology company in Ja-Ela, Sri Lanka, offering software development, web development, mobile apps, IT consulting, cloud solutions and technical support.">
+    <link rel="canonical" href="https://techromeinternational.com/">
+    <meta name="theme-color" content="#06111f">
     <link rel="icon" href="img/Logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="img/Logo.png">
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Techrome Internationals">
+    <meta property="og:title" content="Techrome Internationals | Technology Solutions For A Smarter Future">
+    <meta property="og:description" content="Software, web and mobile development, IT consulting, cloud solutions and technical support from Ja-Ela, Sri Lanka.">
+    <meta property="og:url" content="https://techromeinternational.com/">
+    <meta property="og:image" content="https://techromeinternational.com/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Techrome Internationals logo with the tagline Technology Solutions For A Smarter Future">
+    <meta property="og:locale" content="en_LK">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Techrome Internationals | Technology Solutions For A Smarter Future">
+    <meta name="twitter:description" content="Software, web and mobile development, IT consulting, cloud solutions and technical support from Ja-Ela, Sri Lanka.">
+    <meta name="twitter:image" content="https://techromeinternational.com/assets/img/og-image.jpg">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Techrome Internationals (Pvt) Ltd",
+        "alternateName": "Techrome Internationals",
+        "url": "https://techromeinternational.com/",
+        "logo": "https://techromeinternational.com/img/Logo.png",
+        "image": "https://techromeinternational.com/assets/img/og-image.jpg",
+        "email": "info@techromeinternational.com",
+        "telephone": "+94774522112",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "#289, Negombo Road",
+            "addressLocality": "Ja-Ela",
+            "addressCountry": "LK"
+        },
+        "contactPoint": [
+            {
+                "@type": "ContactPoint",
+                "telephone": "+94774522112",
+                "contactType": "customer service",
+                "areaServed": "LK",
+                "availableLanguage": ["en"]
+            },
+            {
+                "@type": "ContactPoint",
+                "telephone": "+94112815922",
+                "contactType": "customer service",
+                "areaServed": "LK"
+            },
+            {
+                "@type": "ContactPoint",
+                "telephone": "+94112263301",
+                "contactType": "customer service",
+                "areaServed": "LK"
+            }
+        ]
+    }
+    </script>
+
+    <!-- Turn on scroll-reveal only when JavaScript runs and the visitor has not asked for reduced motion.
+         Without this class every element is fully visible. -->
+    <script>
+        (function () {
+            var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            document.documentElement.classList.add("js");
+            if (!reduce && "IntersectionObserver" in window) {
+                document.documentElement.classList.add("reveal-on");
+            }
+        })();
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Saira:wght@600;700;800&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Saira:wght@600;700&display=swap" rel="stylesheet">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
     <link href="css/aaa-credit.css" rel="stylesheet">
 </head>
 
 <body>
-    <div id="spinner" class="show position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-grow text-info" role="status" aria-label="Loading"></div>
-    </div>
+    <!-- Icon set: inline SVG symbols, so every icon renders without icon fonts or external requests. -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="d-none" aria-hidden="true">
+        <defs>
+            <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+            <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+            <symbol id="i-phone-device" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+            <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+            <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4.5 4.5 0 0 1-.5 9z"/><path d="M12 16v-5M9.5 13.5 12 11l2.5 2.5"/></symbol>
+            <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-1.5 2.5-4 2.5h-2"/></symbol>
+            <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol>
+            <symbol id="i-growth" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="m4 15 5-5 4 3 7-7"/><path d="M15 6h5v5"/></symbol>
+            <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.3-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.2l1.6 4.2-2.2 1.5a11 11 0 0 0 7.2 7.2l1.5-2.2 4.2 1.6V19a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+            <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-7.4 12.7L3.5 20.5l4.4-1.1A8.5 8.5 0 1 0 12 3.5z"/><path d="M9 9.2c0 3 2.6 5.8 5.8 5.8l1.2-1.6-2-1-1 .8a4 4 0 0 1-2.2-2.2l.8-1-1-2z"/></symbol>
+            <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></symbol>
+            <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 5.5l6.5 6.5-6.5 6.5"/></symbol>
+            <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+            <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4.5L16 4.5a2.1 2.1 0 0 1 3 3L8 18.5z"/><path d="M14 6.5l3 3"/></symbol>
+            <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 16.5 9 5 9-5"/></symbol>
+            <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.8 19.5 6v5.5c0 4.6-3.2 8.4-7.5 9.7-4.3-1.3-7.5-5.1-7.5-9.7V6z"/><path d="m8.8 12 2.2 2.2 4.4-4.4"/></symbol>
+            <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2M3 12.5h18"/></symbol>
+            <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9.5" r="1.8"/><path d="m21 16-5-5-9 9"/></symbol>
+            <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+            <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4.5A1.5 1.5 0 0 1 16.5 20h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></symbol>
+            <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></symbol>
+        </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-        <nav class="navbar navbar-expand-lg navbar-dark tech-navbar">
-            <div class="container">
+        <nav class="tech-nav" aria-label="Main">
+            <div class="container nav-inner">
                 <a class="navbar-brand d-flex align-items-center gap-3" href="#home" aria-label="Techrome Internationals home">
                     <span class="techrome-logo" aria-hidden="true">
-                        <img src="img/Logo.png" alt="Techrome Internationals logo">
+                        <img src="img/Logo.png" alt="" width="104" height="107">
                     </span>
                     <span class="brand-copy">
                         <span class="brand-name">TECHROME</span>
                         <span class="brand-subtitle">INTERNATIONALS</span>
                     </span>
                 </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
+                <button class="nav-toggle" type="button" aria-controls="mainNav" aria-expanded="false">
+                    <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+                    <span class="visually-hidden">Menu</span>
                 </button>
-                <div class="collapse navbar-collapse" id="mainNavbar">
-                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
-                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#why-us">Why Us</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                <div class="nav-menu" id="mainNav">
+                    <ul class="nav-list">
+                        <li><a class="nav-link" href="#about">About</a></li>
+                        <li><a class="nav-link" href="#services">Services</a></li>
+                        <li><a class="nav-link" href="#process">How we work</a></li>
+                        <li><a class="nav-link" href="#work">Work</a></li>
+                        <li><a class="nav-link" href="#contact">Contact</a></li>
                     </ul>
-                    <a class="btn btn-tech ms-lg-4 mt-3 mt-lg-0" href="#contact">Contact Us</a>
+                    <a class="btn-tech" href="#contact">Start a project</a>
                 </div>
             </div>
         </nav>
     </header>
 
-    <main>
-        <section id="home" class="hero-section d-flex align-items-center">
-            <div class="hero-overlay"></div>
-            <div class="hero-glow hero-glow-one"></div>
-            <div class="hero-glow hero-glow-two"></div>
-            <div class="container position-relative">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7">
-                        <div class="section-kicker js-reveal">Sri Lanka Technology / IT Solutions Company</div>
-                        <h1 class="hero-title js-reveal">Technology Solutions For A Smarter Future</h1>
-                        <p class="hero-lead js-reveal">Techrome Internationals (Pvt) Ltd provides reliable technology solutions designed to help businesses improve efficiency, productivity, and digital growth.</p>
-                        <div class="d-flex flex-column flex-sm-row gap-3 js-reveal">
-                            <a class="btn btn-tech btn-tech-lg" href="#contact">Contact Us</a>
-                            <a class="btn btn-outline-tech btn-tech-lg" href="#about">Learn More</a>
-                        </div>
-                        <div class="hero-pills js-reveal">
-                            <span>Software Development</span>
-                            <span>Web Development</span>
-                            <span>Cloud Solutions</span>
-                            <span>IT Consulting</span>
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="hero-panel js-reveal">
-                            <div class="hero-panel-top">
-                                <span class="panel-badge">Trusted Technology Partner</span>
-                                <h2>Focused on practical digital solutions for modern businesses.</h2>
-                                <p>We combine strategy, engineering, and dependable support to deliver secure and scalable technology outcomes.</p>
-                            </div>
-                            <div class="hero-panel-grid">
-                                <div>
-                                    <i class="bi bi-shield-check"></i>
-                                    <strong>Reliable Delivery</strong>
-                                    <span>Built for business continuity and long-term support.</span>
-                                </div>
-                                <div>
-                                    <i class="bi bi-cloud-check"></i>
-                                    <strong>Cloud Ready</strong>
-                                    <span>Modern solutions designed for flexible growth.</span>
-                                </div>
-                                <div>
-                                    <i class="bi bi-laptop"></i>
-                                    <strong>Modern Engineering</strong>
-                                    <span>Technology that keeps pace with change.</span>
-                                </div>
-                                <div>
-                                    <i class="bi bi-headset"></i>
-                                    <strong>Support First</strong>
-                                    <span>Responsive assistance for smooth operations.</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+    <main id="main">
+        <section id="home" class="hero-section" aria-labelledby="hero-title">
+            <div class="hero-media" aria-hidden="true">
+                <!-- The video source is added by js/main.js only on wider screens without reduced motion.
+                     Otherwise only the poster image (CSS background) is shown. -->
+                <video class="hero-video" muted loop playsinline preload="none" poster="assets/img/hero-poster.webp" data-src="assets/video/hero.mp4"></video>
+            </div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="container hero-content">
+                <p class="section-kicker">Technology company &middot; Ja-Ela, Sri Lanka</p>
+                <h1 id="hero-title" class="hero-title">Technology Solutions For A Smarter Future</h1>
+                <p class="hero-lead">Techrome Internationals (Pvt) Ltd builds software, websites and mobile apps, and provides IT consulting, cloud solutions and technical support for businesses in Sri Lanka.</p>
+                <div class="hero-actions">
+                    <a class="btn-tech btn-tech-lg" href="#contact">Discuss your project
+                        <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                    <a class="btn-outline-tech btn-tech-lg" href="#services">View services</a>
                 </div>
+                <ul class="hero-facts" aria-label="Quick contact">
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+94774522112">+94 774 522 112</a></li>
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:info@techromeinternational.com">info@techromeinternational.com</a></li>
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>#289, Negombo Road, Ja-Ela</span></li>
+                </ul>
             </div>
         </section>
 
-        <section id="about" class="content-section section-alt">
+        <section id="about" class="content-section section-alt" aria-labelledby="about-title">
             <div class="container">
-                <div class="section-heading text-center js-reveal">
-                    <span class="section-tag">About Us</span>
-                    <h2>About Techrome Internationals</h2>
-                </div>
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7 js-reveal">
+                <div class="row align-items-center g-4 g-lg-5">
+                    <div class="col-lg-6 js-reveal">
+                        <span class="section-tag">About us</span>
+                        <h2 id="about-title" class="section-title">About Techrome Internationals</h2>
                         <p>Techrome Internationals (Pvt) Ltd is a Sri Lankan technology company based in Ja-Ela, providing professional technology solutions for modern businesses.</p>
                         <p>We focus on delivering reliable, innovative, and efficient digital solutions while maintaining strong values of professionalism, quality, and customer satisfaction.</p>
                         <p class="mb-0">Our goal is to help organizations use technology effectively to improve their operations and achieve sustainable growth.</p>
                     </div>
-                    <div class="col-lg-5 js-reveal">
+                    <div class="col-lg-6 js-reveal">
                         <div class="about-card">
-                            <div class="about-card-top">
-                                <span>What We Bring</span>
-                                <h3>Modern capabilities with a business-first approach.</h3>
-                            </div>
-                            <div class="about-list">
-                                <div>
-                                    <i class="bi bi-cpu"></i>
+                            <p class="about-card-label">What we bring</p>
+                            <h3>Modern capabilities with a business-first approach.</h3>
+                            <ul class="about-list">
+                                <li>
+                                    <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></span>
                                     <div>
                                         <strong>Practical Technology</strong>
                                         <span>Aligned with your operational needs.</span>
                                     </div>
-                                </div>
-                                <div>
-                                    <i class="bi bi-graph-up-arrow"></i>
+                                </li>
+                                <li>
+                                    <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-growth"/></svg></span>
                                     <div>
                                         <strong>Digital Growth</strong>
                                         <span>Built to support long-term expansion.</span>
                                     </div>
-                                </div>
-                                <div>
-                                    <i class="bi bi-people"></i>
+                                </li>
+                                <li>
+                                    <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
                                     <div>
                                         <strong>Professional Partnership</strong>
                                         <span>Clear communication and dependable delivery.</span>
                                     </div>
-                                </div>
-                            </div>
+                                </li>
+                            </ul>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="services" class="content-section services-section">
+        <section id="services" class="content-section" aria-labelledby="services-title">
             <div class="container">
-                <div class="section-heading text-center js-reveal">
+                <div class="section-heading js-reveal">
                     <span class="section-tag">Services</span>
-                    <h2>Solutions Built For Your Business</h2>
+                    <h2 id="services-title" class="section-title">Solutions built for your business</h2>
+                    <p class="section-intro">Six services, delivered by one team, from the first conversation to ongoing support.</p>
                 </div>
                 <div class="row g-4">
                     <div class="col-md-6 col-lg-4 js-reveal">
                         <article class="service-card">
-                            <div class="service-icon"><i class="bi bi-code-slash"></i></div>
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
                             <h3>Software Development</h3>
                             <p>Custom software solutions designed to meet unique business requirements.</p>
+                            <ul class="check-list">
+                                <li>Custom business applications</li>
+                                <li>Integrations and APIs between systems</li>
+                                <li>Maintenance and upgrades of existing software</li>
+                            </ul>
                         </article>
                     </div>
                     <div class="col-md-6 col-lg-4 js-reveal">
                         <article class="service-card">
-                            <div class="service-icon"><i class="bi bi-globe2"></i></div>
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span>
                             <h3>Web Development</h3>
                             <p>Modern, responsive, and user-friendly websites built with the latest technologies.</p>
+                            <ul class="check-list">
+                                <li>Responsive business websites</li>
+                                <li>E-commerce stores</li>
+                                <li>Content management systems (CMS)</li>
+                            </ul>
                         </article>
                     </div>
                     <div class="col-md-6 col-lg-4 js-reveal">
                         <article class="service-card">
-                            <div class="service-icon"><i class="bi bi-phone"></i></div>
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone-device"/></svg></span>
                             <h3>Mobile Application Solutions</h3>
                             <p>Professional mobile applications designed for Android and iOS platforms.</p>
+                            <ul class="check-list">
+                                <li>Android and iOS apps</li>
+                                <li>App design and user experience</li>
+                                <li>App store publishing and updates</li>
+                            </ul>
                         </article>
                     </div>
                     <div class="col-md-6 col-lg-4 js-reveal">
                         <article class="service-card">
-                            <div class="service-icon"><i class="bi bi-diagram-3"></i></div>
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg></span>
                             <h3>IT Consulting</h3>
                             <p>Technology guidance and solutions to help businesses make better digital decisions.</p>
+                            <ul class="check-list">
+                                <li>Review of current systems and needs</li>
+                                <li>Software and hardware selection</li>
+                                <li>Digital transformation planning</li>
+                            </ul>
                         </article>
                     </div>
                     <div class="col-md-6 col-lg-4 js-reveal">
                         <article class="service-card">
-                            <div class="service-icon"><i class="bi bi-cloud-arrow-up"></i></div>
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span>
                             <h3>Cloud Solutions</h3>
                             <p>Secure and scalable cloud-based solutions for modern businesses.</p>
+                            <ul class="check-list">
+                                <li>Migration to the cloud</li>
+                                <li>Cloud hosting and backups</li>
+                                <li>Business email and collaboration tools</li>
+                            </ul>
                         </article>
                     </div>
                     <div class="col-md-6 col-lg-4 js-reveal">
                         <article class="service-card">
-                            <div class="service-icon"><i class="bi bi-headset"></i></div>
+                            <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg></span>
                             <h3>Technical Support</h3>
                             <p>Reliable maintenance and technical assistance for smooth operations.</p>
+                            <ul class="check-list">
+                                <li>Hardware and software troubleshooting</li>
+                                <li>Routine maintenance and updates</li>
+                                <li>Network setup and support</li>
+                            </ul>
                         </article>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="why-us" class="content-section section-alt">
+        <section id="process" class="content-section section-alt" aria-labelledby="process-title">
             <div class="container">
-                <div class="section-heading text-center js-reveal">
-                    <span class="section-tag">Why Choose Us</span>
-                    <h2>Why Choose Techrome?</h2>
+                <div class="section-heading js-reveal">
+                    <span class="section-tag">How we work</span>
+                    <h2 id="process-title" class="section-title">Discover, design, build, support</h2>
+                    <p class="section-intro">Every project follows the same four steps, so you always know what happens next.</p>
                 </div>
+                <ol class="process-steps">
+                    <li class="process-step js-reveal">
+                        <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
+                        <span class="step-number">01</span>
+                        <h3>Discover</h3>
+                        <p>We learn how your business works, what you need, and what success looks like.</p>
+                    </li>
+                    <li class="process-step js-reveal">
+                        <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg></span>
+                        <span class="step-number">02</span>
+                        <h3>Design</h3>
+                        <p>We plan the solution, agree on scope and timeline, and design how it will look and work.</p>
+                    </li>
+                    <li class="process-step js-reveal">
+                        <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+                        <span class="step-number">03</span>
+                        <h3>Build</h3>
+                        <p>We develop, test and launch, and keep you updated at each stage.</p>
+                    </li>
+                    <li class="process-step js-reveal">
+                        <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+                        <span class="step-number">04</span>
+                        <h3>Support</h3>
+                        <p>After launch we maintain, update and support the solution so it keeps running smoothly.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="industries" class="industries-section" aria-labelledby="industries-title">
+            <div class="container">
+                <div class="industries-inner js-reveal">
+                    <h2 id="industries-title" class="industries-title">Industries we serve</h2>
+                    <!-- [INDUSTRIES - ask client]: replace each item below with a real industry. -->
+                    <ul class="industry-list">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>[INDUSTRY 1]</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>[INDUSTRY 2]</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>[INDUSTRY 3]</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>[INDUSTRY 4]</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>[INDUSTRY 5]</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>[INDUSTRY 6]</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="content-section" aria-labelledby="work-title">
+            <div class="container">
+                <div class="section-heading js-reveal">
+                    <span class="section-tag">Recent work</span>
+                    <h2 id="work-title" class="section-title">Recent work</h2>
+                    <p class="section-intro">[RECENT WORK INTRO - ask client]</p>
+                </div>
+                <!-- [PROJECT - ask client]: replace each card with a real project, or remove the section until projects can be shown. -->
                 <div class="row g-4">
-                    <div class="col-md-6 col-lg-3 js-reveal">
-                        <article class="feature-card">
-                            <i class="bi bi-stars"></i>
-                            <h3>Innovation</h3>
-                            <p>Using modern technology to create effective solutions.</p>
+                    <div class="col-md-6 col-lg-4 js-reveal">
+                        <article class="work-card">
+                            <div class="work-media" role="img" aria-label="Project image placeholder">
+                                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>
+                                <span>[PROJECT IMAGE]</span>
+                            </div>
+                            <div class="work-body">
+                                <p class="work-meta">[SERVICE] &middot; [INDUSTRY]</p>
+                                <h3>[PROJECT NAME]</h3>
+                                <p>[ONE-SENTENCE SUMMARY OF WHAT WAS BUILT AND THE RESULT]</p>
+                            </div>
                         </article>
                     </div>
-                    <div class="col-md-6 col-lg-3 js-reveal">
-                        <article class="feature-card">
-                            <i class="bi bi-person-check"></i>
-                            <h3>Professional Expertise</h3>
-                            <p>A dedicated team focused on delivering quality results.</p>
+                    <div class="col-md-6 col-lg-4 js-reveal">
+                        <article class="work-card">
+                            <div class="work-media" role="img" aria-label="Project image placeholder">
+                                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>
+                                <span>[PROJECT IMAGE]</span>
+                            </div>
+                            <div class="work-body">
+                                <p class="work-meta">[SERVICE] &middot; [INDUSTRY]</p>
+                                <h3>[PROJECT NAME]</h3>
+                                <p>[ONE-SENTENCE SUMMARY OF WHAT WAS BUILT AND THE RESULT]</p>
+                            </div>
                         </article>
                     </div>
-                    <div class="col-md-6 col-lg-3 js-reveal">
-                        <article class="feature-card">
-                            <i class="bi bi-check2-circle"></i>
-                            <h3>Reliable Solutions</h3>
-                            <p>Providing dependable technology services for businesses.</p>
-                        </article>
-                    </div>
-                    <div class="col-md-6 col-lg-3 js-reveal">
-                        <article class="feature-card">
-                            <i class="bi bi-chat-dots"></i>
-                            <h3>Customer Focus</h3>
-                            <p>Building long-term relationships through trust and support.</p>
+                    <div class="col-md-6 col-lg-4 js-reveal">
+                        <article class="work-card">
+                            <div class="work-media" role="img" aria-label="Project image placeholder">
+                                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>
+                                <span>[PROJECT IMAGE]</span>
+                            </div>
+                            <div class="work-body">
+                                <p class="work-meta">[SERVICE] &middot; [INDUSTRY]</p>
+                                <h3>[PROJECT NAME]</h3>
+                                <p>[ONE-SENTENCE SUMMARY OF WHAT WAS BUILT AND THE RESULT]</p>
+                            </div>
                         </article>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="content-section values-section">
+        <section id="contact" class="content-section section-alt" aria-labelledby="contact-title">
             <div class="container">
-                <div class="section-heading text-center js-reveal">
-                    <span class="section-tag">Our Values</span>
-                    <h2>Principles That Guide Our Work</h2>
-                </div>
-                <div class="value-grid js-reveal">
-                    <div>Innovation</div>
-                    <div>Integrity</div>
-                    <div>Quality</div>
-                    <div>Commitment</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="content-section contact-section section-alt">
-            <div class="container">
-                <div class="section-heading text-center js-reveal">
+                <div class="section-heading js-reveal">
                     <span class="section-tag">Contact</span>
-                    <h2>Get In Touch</h2>
+                    <h2 id="contact-title" class="section-title">Get in touch</h2>
+                    <p class="section-intro">Tell us what you need. Call, send a WhatsApp message, or use the form below.</p>
                 </div>
                 <div class="row g-4 align-items-stretch">
                     <div class="col-lg-5 js-reveal">
                         <div class="contact-card h-100">
-                            <h3>TECHROME INTERNATIONALS (PVT) LTD</h3>
-                            <div class="contact-list">
-                                <div>
-                                    <i class="bi bi-geo-alt"></i>
+                            <h3>Techrome Internationals (Pvt) Ltd</h3>
+                            <ul class="contact-list">
+                                <li>
+                                    <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
                                     <div>
-                                        <span>Address</span>
-                                        <strong>#289, Negombo Road,<br>Ja-Ela,<br>Sri Lanka</strong>
+                                        <span class="contact-label">Address</span>
+                                        <address class="mb-0">#289, Negombo Road,<br>Ja-Ela,<br>Sri Lanka</address>
                                     </div>
-                                </div>
-                                <div>
-                                    <i class="bi bi-telephone"></i>
+                                </li>
+                                <li>
+                                    <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
                                     <div>
-                                        <span>Phone</span>
-                                        <strong><a href="tel:+94774522112">+94 774 522 112</a></strong>
-                                        <strong><a href="tel:+94112815922">+94 112 815 922</a></strong>
-                                        <strong><a href="tel:+94112263301">+94 112 263 301</a></strong>
+                                        <span class="contact-label">Phone</span>
+                                        <dl class="phone-list">
+                                            <div><dt>Mobile</dt><dd><a href="tel:+94774522112">+94 774 522 112</a></dd></div>
+                                            <div><dt>Office</dt><dd><a href="tel:+94112815922">+94 112 815 922</a></dd></div>
+                                            <div><dt>Office</dt><dd><a href="tel:+94112263301">+94 112 263 301</a></dd></div>
+                                        </dl>
                                     </div>
-                                </div>
-                                <div>
-                                    <i class="bi bi-envelope"></i>
+                                </li>
+                                <li>
+                                    <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
                                     <div>
-                                        <span>Email</span>
-                                        <strong><a href="mailto:info@techromeinternational.com">info@techromeinternational.com</a></strong>
+                                        <span class="contact-label">Email</span>
+                                        <a href="mailto:info@techromeinternational.com">info@techromeinternational.com</a>
                                     </div>
-                                </div>
-                            </div>
+                                </li>
+                            </ul>
+                            <a class="btn-whatsapp" href="https://wa.me/94774522112" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
+                                WhatsApp +94 774 522 112
+                            </a>
                         </div>
                     </div>
                     <div class="col-lg-7 js-reveal">
-                        <form class="contact-form h-100" onsubmit="return false;">
+                        <!-- Without JavaScript the form falls back to a plain mailto: submission.
+                             With JavaScript (js/main.js) it opens the visitor's email app with a pre-filled
+                             subject and body, or WhatsApp, and shows a confirmation message. -->
+                        <form class="contact-form h-100" id="contactForm" action="mailto:info@techromeinternational.com" method="post" enctype="text/plain" novalidate>
                             <div class="row g-3">
                                 <div class="col-md-6">
-                                    <label class="form-label" for="name">Name</label>
-                                    <input id="name" class="form-control" type="text" placeholder="Your name">
+                                    <label class="form-label" for="name">Name <span aria-hidden="true">*</span></label>
+                                    <input id="name" name="name" class="form-control" type="text" autocomplete="name" required>
                                 </div>
                                 <div class="col-md-6">
-                                    <label class="form-label" for="email">Email</label>
-                                    <input id="email" class="form-control" type="email" placeholder="Your email">
+                                    <label class="form-label" for="email">Email <span aria-hidden="true">*</span></label>
+                                    <input id="email" name="email" class="form-control" type="email" autocomplete="email" required>
                                 </div>
                                 <div class="col-md-6">
                                     <label class="form-label" for="phone">Phone</label>
-                                    <input id="phone" class="form-control" type="tel" placeholder="Your phone number">
+                                    <input id="phone" name="phone" class="form-control" type="tel" autocomplete="tel">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="service">Service</label>
+                                    <select id="service" name="service" class="form-select">
+                                        <option value="">Not sure yet</option>
+                                        <option>Software Development</option>
+                                        <option>Web Development</option>
+                                        <option>Mobile Application Solutions</option>
+                                        <option>IT Consulting</option>
+                                        <option>Cloud Solutions</option>
+                                        <option>Technical Support</option>
+                                    </select>
                                 </div>
                                 <div class="col-12">
-                                    <label class="form-label" for="message">Message</label>
-                                    <textarea id="message" class="form-control" rows="6" placeholder="Tell us about your project"></textarea>
+                                    <label class="form-label" for="message">Message <span aria-hidden="true">*</span></label>
+                                    <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
                                 </div>
                                 <div class="col-12">
-                                    <button class="btn btn-tech btn-tech-lg" type="submit">Submit</button>
+                                    <p class="form-note">Fields marked * are required. Sending opens your email app or WhatsApp with your message ready to send.</p>
+                                    <div class="form-actions">
+                                        <button class="btn-tech btn-tech-lg" type="submit" data-channel="email">
+                                            <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg> Send by email
+                                        </button>
+                                        <button class="btn-outline-tech btn-tech-lg js-only" type="submit" data-channel="whatsapp" hidden>
+                                            <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Send via WhatsApp
+                                        </button>
+                                    </div>
+                                    <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
                                 </div>
                             </div>
                         </form>
                     </div>
+                </div>
+                <div class="map-wrap js-reveal">
+                    <iframe
+                        title="Map showing Techrome Internationals at #289, Negombo Road, Ja-Ela, Sri Lanka"
+                        src="https://www.google.com/maps?q=289+Negombo+Road,+Ja-Ela,+Sri+Lanka&amp;output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen></iframe>
+                    <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=289+Negombo+Road%2C+Ja-Ela%2C+Sri+Lanka" target="_blank" rel="noopener noreferrer">
+                        Open in Google Maps <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                    </a>
                 </div>
             </div>
         </section>
@@ -338,7 +523,7 @@
                 <div class="col-lg-4">
                     <a class="footer-brand d-inline-flex align-items-center gap-3" href="#home">
                         <span class="techrome-logo" aria-hidden="true">
-                            <img src="img/Logo.png" alt="Techrome Internationals logo">
+                            <img src="img/Logo.png" alt="" width="104" height="107" loading="lazy">
                         </span>
                         <span class="brand-copy">
                             <span class="brand-name">TECHROME</span>
@@ -347,20 +532,21 @@
                     </a>
                     <p class="footer-text mt-3">Technology Solutions For A Smarter Future</p>
                 </div>
-                <div class="col-lg-4">
-                    <h3 class="footer-title">Contact</h3>
+                <div class="col-sm-6 col-lg-4">
+                    <h2 class="footer-title">Contact</h2>
                     <p class="footer-text mb-2">#289, Negombo Road, Ja-Ela, Sri Lanka</p>
-                    <p class="footer-text mb-2"><a href="tel:+94774522112">+94 774 522 112</a></p>
-                    <p class="footer-text mb-2"><a href="tel:+94112815922">+94 112 815 922</a></p>
-                    <p class="footer-text mb-2"><a href="tel:+94112263301">+94 112 263 301</a></p>
+                    <p class="footer-text mb-2">Mobile: <a href="tel:+94774522112">+94 774 522 112</a></p>
+                    <p class="footer-text mb-2">Office: <a href="tel:+94112815922">+94 112 815 922</a></p>
+                    <p class="footer-text mb-2">Office: <a href="tel:+94112263301">+94 112 263 301</a></p>
                     <p class="footer-text mb-0"><a href="mailto:info@techromeinternational.com">info@techromeinternational.com</a></p>
                 </div>
-                <div class="col-lg-4">
-                    <h3 class="footer-title">Quick Links</h3>
+                <div class="col-sm-6 col-lg-4">
+                    <h2 class="footer-title">Quick Links</h2>
                     <div class="footer-links">
                         <a href="#about">About</a>
                         <a href="#services">Services</a>
-                        <a href="#why-us">Why Us</a>
+                        <a href="#process">How we work</a>
+                        <a href="#work">Recent work</a>
                         <a href="#contact">Contact</a>
                     </div>
                 </div>
@@ -387,11 +573,10 @@
     </footer>
 
     <a href="#home" class="back-to-top" aria-label="Back to top">
-        <i class="fa fa-arrow-up"></i>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
     </a>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </body>
 
 </html>
