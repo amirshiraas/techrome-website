@@ -697,56 +697,6 @@ a:hover {
     color: var(--techrome-cyan);
 }
 
-/* ---------- Recent work ---------- */
-
-.work-card {
-    height: 100%;
-    overflow: hidden;
-    border-radius: var(--radius-lg);
-    border: 1px solid var(--techrome-border);
-    background: var(--techrome-surface);
-}
-
-.work-media {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    aspect-ratio: 16 / 10;
-    color: var(--techrome-muted);
-    font-size: 0.85rem;
-    letter-spacing: 0.06em;
-    background:
-        repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.025) 0 12px, transparent 12px 24px),
-        var(--techrome-navy-3);
-    border-bottom: 1px solid var(--techrome-border);
-}
-
-.work-media .icon {
-    font-size: 1.8rem;
-    color: rgba(0, 213, 255, 0.6);
-}
-
-.work-body {
-    padding: 1.5rem;
-}
-
-.work-meta {
-    margin-bottom: 0.4rem;
-    color: var(--techrome-cyan);
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-}
-
-.work-body p:last-child {
-    margin: 0;
-    color: var(--techrome-muted);
-    font-size: 0.95rem;
-}
-
 /* ---------- Contact ---------- */
 
 .contact-card,
