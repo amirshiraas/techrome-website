@@ -1,0 +1,57 @@
+/* AAA Digital Labs footer credit. New styles only; no existing footer rules are changed. */
+.aaa-credit {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin-top: 1rem;
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.aaa-credit a {
+    color: inherit;
+    opacity: 0.75;
+    transition: opacity 0.2s ease;
+}
+
+.aaa-credit a:hover,
+.aaa-credit a:focus-visible {
+    color: inherit;
+    opacity: 1;
+}
+
+.aaa-credit-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.aaa-credit-logo {
+    display: block;
+    width: auto;
+    height: 14px;
+    flex-shrink: 0;
+}
+
+.aaa-credit-name {
+    font-weight: 600;
+}
+
+.aaa-credit-social {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.aaa-credit-icon {
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+}
+
+.aaa-credit-icon svg {
+    display: block;
+}
