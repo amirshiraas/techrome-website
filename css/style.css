@@ -650,53 +650,6 @@ a:hover {
     font-size: 0.95rem;
 }
 
-/* ---------- Industries ---------- */
-
-.industries-section {
-    padding: 2.5rem 0;
-    border-bottom: 1px solid var(--techrome-border);
-}
-
-.industries-inner {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 1rem 2rem;
-}
-
-.industries-title {
-    margin: 0;
-    font-size: 1rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--techrome-cyan);
-}
-
-.industry-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.industry-list li {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 0.45rem 0.9rem;
-    border-radius: 999px;
-    border: 1px solid var(--techrome-border);
-    background: var(--techrome-surface);
-    font-size: 0.9rem;
-}
-
-.industry-list .icon {
-    color: var(--techrome-cyan);
-}
-
 /* ---------- Contact ---------- */
 
 .contact-card,
